@@ -302,12 +302,12 @@ export default function AtlasMap({
   const [showGCC, setShowGCC] = useState(true);
   const [showZones, setShowZones] = useState(false);
   const [showWards, setShowWards] = useState(false);
-  const [showMetroOperational, setShowMetroOperational] = useState(true);
-  const [showMetroConstruction, setShowMetroConstruction] = useState(true);
+  const [showMetroOperational, setShowMetroOperational] = useState(false);
+  const [showMetroConstruction, setShowMetroConstruction] = useState(false);
   const [showMetroPlanned, setShowMetroPlanned] = useState(false);
   const [showPlannedNotice, setShowPlannedNotice] = useState(false);
-  const [showSuburban, setShowSuburban] = useState(true);
-  const [showMRTS, setShowMRTS] = useState(true);
+  const [showSuburban, setShowSuburban] = useState(false);
+  const [showMRTS, setShowMRTS] = useState(false);
   const [isSatellite, setIsSatellite] = useState(false);
   const [is3D, setIs3D] = useState(false);
 
