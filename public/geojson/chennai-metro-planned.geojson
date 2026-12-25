@@ -1,0 +1,32 @@
+﻿{
+    "type":  "FeatureCollection",
+    "features":  [
+                     {
+                         "type":  "Feature",
+                         "id":  "way/1547539687",
+                         "properties":  {
+                                            "@id":  "way/1547539687",
+                                            "bridge":  "viaduct",
+                                            "layer":  "1",
+                                            "name":  "Yellow Line (Elevated): Poonamallee - Sunguvarchatiram (proposed)",
+                                            "operator":  "Chennai Metro",
+                                            "railway":  "subway",
+                                            "display_status":  "proposed",
+                                            "transport_mode":  "Metro"
+                                        },
+                         "geometry":  {
+                                          "type":  "LineString",
+                                          "coordinates":  [
+                                                              [
+                                                                  79.9513877,
+                                                                  12.9705443
+                                                              ],
+                                                              [
+                                                                  79.9513475,
+                                                                  12.9704442
+                                                              ]
+                                                          ]
+                                      }
+                     }
+                 ]
+}
